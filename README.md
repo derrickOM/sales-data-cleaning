@@ -10,11 +10,11 @@ consistency and readability for further analysis.
 - Documented the cleaning process using a data cleaning log and data dictionary.
 
 ## Tools Used 
--Microsoft Excel
--Text Functions
--IFERROR
--Remove Duplicates
--Text to Columns
+- Microsoft Excel
+    - Text Functions
+    - IFERROR
+    - Remove Duplicates
+    - Text to Columns
 
 ## Project Files
 - Sales Data.xlsx - contains the raw dataset, cleaned dataset, data cleaning log and data dictionary.
