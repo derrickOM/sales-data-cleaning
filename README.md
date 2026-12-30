@@ -10,7 +10,7 @@ consistency and readability for further analysis.
 - Documented the cleaning process using a data cleaning log and data dictionary.
 
 ## Tools Used 
-Microsoft Excel
+*Microsoft Excel
 -Text Functions
 -IFERROR
 -Remove Duplicates
